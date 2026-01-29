@@ -1,0 +1,28 @@
+<svg width="500" height="250" viewBox="0 0 500 250" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradIcon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff4da6"></stop>
+      <stop offset="50%" stop-color="#00bfff"></stop>
+      <stop offset="100%" stop-color="#ff4da6"></stop>
+    </linearGradient>
+    <filter id="glowIcon">
+      <feGaussianBlur stdDeviation="4" result="blur"></feGaussianBlur>
+      <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0
+                0 1 0 0 0
+                0 0 1 0 0
+                0 0 0 0.8 0"></feColorMatrix>
+      <feMerge>
+        <feMergeNode></feMergeNode>
+        <feMergeNode in="SourceGraphic"></feMergeNode>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Icon: speed lines -->
+  <path d="M70 160 L160 120 L160 200 Z" fill="url(#gradIcon)" filter="url(#glowIcon)"></path>
+  <path d="M150 160 L240 125 L240 195 Z" fill="url(#gradIcon)" opacity="0.8"></path>
+  <path d="M230 160 L320 130 L320 190 Z" fill="url(#gradIcon)" opacity="0.6"></path>
+
+  <!-- Outline circle -->
+  <circle cx="250" cy="125" r="95" fill="none" stroke="url(#gradIcon)" stroke-width="6" opacity="0.7" filter="url(#glowIcon)"></circle>
+</svg>

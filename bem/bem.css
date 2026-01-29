@@ -1,0 +1,94 @@
+.header{
+    padding: 20px;
+    background-color: rgb(167, 64, 64);
+}
+
+.header__title{
+font-size: 24px;
+}
+
+.header__description{
+    font-size: 14px;
+    opacity: 0,9px;
+}
+
+.header__dark{
+    background-color: black;
+    color: white;
+}
+
+.header__primary{
+    color: orange;
+}
+
+.NAVBAR{
+    padding: 10px 20px;
+    background: wheat;
+    border-bottom: 1px 2px solid blue;
+
+}
+
+.NAVBAR__menu{
+    display: flex;
+    gap: 16px;
+    list-style: none;
+    padding: 0;
+}
+.NAVBAR_ITEM{
+    cursor: stikcy;
+    color: rgb(255, 153, 0);
+}
+.NAVBAR__sticky{
+position: sticky;
+top: 0;
+}
+
+.card{
+    border: 1px red;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+.card__title{
+    font-size: 20px;
+    color: orangered;
+}
+
+.card__description{
+    font-size: 14px;
+    color: gray;
+}
+
+.card__dark{
+    background-color: black;
+    color: white;
+}
+
+.card__title--secodory{
+    color: wheat;
+ }
+  .text-red{
+    color: red;
+    line-height: 20px;
+  }
+
+   .text-blue{
+    color: rgb(111, 0, 255);
+    line-height: 20px;
+  }
+   .text-brown{
+    color: brown;
+    line-height: 20px;
+  }
+
+  .btn{
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    background-color: green;
+  }
+
+  btn__tabel :hover{
+    color: black;
+  }
